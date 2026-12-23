@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IG9ibGlnYXRpb24tdHJhY2tlcgpkZXNjcmlwdGlvbjog5bGl57qm5LmJ5Yqh5LiO5YWz6ZSu5pel5pyf5oq95Y+W77ya5LuY5qy+5pel44CB5Lqk5LuY5pel44CB6YCa55+l5pyf5LiO57ut57qm56qX5Y+j44CCCi0tLQoKIyBvYmxpZ2F0aW9uLXRyYWNrZXIKCj4g5bGl57qm5LmJ5Yqh5LiO5YWz6ZSu5pel5pyf5oq95Y+W77ya5LuY5qy+5pel44CB5Lqk5LuY5pel44CB6YCa55+l5pyf5LiO57ut57qm56qX5Y+j44CCCgojIyDkvZXml7bop6blj5EKCuWQiOWQjOetvue9suWQjumcgOimgeW7uuWPsOi0puOAgei3n+i4quWxpee6puiKgueCueaXtuS9v+eUqOOAggoKIyMg5qih5Z6L6Lev55SxCgotIOmmlumAie+8mltnbG0tNS40XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZ2xtLTUuNC5odG1sKeOAgVtkZWVwc2Vlay12NC4xLWZsYXNoLTEyMTRdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9kZWVwc2Vlay12NC4xLWZsYXNoLTEyMTQuaHRtbCkKLSBCYXNlIFVSTO+8mmBodHRwczovL3RyeWFsbGFwaS5jb20vdjFg77yI5Zu95YaF6IqC54K5IGBodHRwczovL2FwaS50cnlhbGxhcGkuY29tL3YxYO+8iQotIOiuoei0ueWPo+W+hO+8muWunumZheaJo+i0uSA9IGB1bml0X3ByaWNlYCDDlyDku6TniYzliIbnu4TlgI3njofvvIzor6bop4HlkITmqKHlnovlrp7mtYvkuJPpobXvvJvpn7PpopEv5a6e5pe257G75qih5Z6L5aSa5L2/55So5LiT55So56uv54K577yIVGV4dCB0byBzcGVlY2ggLyBTcGVlY2ggdG8gdGV4dCAvIHJlYWx0aW1lIC8gQXN5bmMgc3BlZWNo77yJ77yMKirosIPnlKjliY3liqHlv4XmoLjlr7nmqKHlnovkuJPpobXliJflh7rnmoTmlK/mjIHnq6/ngrkqKu+8jOS4jeimgem7mOiupOWll+eUqCBgL3YxL2NoYXQvY29tcGxldGlvbnNg44CCCgojIyDlt6XkvZzmtYEKCjEuIOaKveWPluaJgOacieW4puaXpeacn+aIluinpuWPkeadoeS7tueahOS5ieWKoe+8jOagh+WHhuWMluS4uiBb5LqL6aG5IHwg6LSj5Lu75pa5IHwg5oiq5q2i5pelIHwg5YmN572u5p2h5Lu2IHwg6L+d57qm5ZCO5p6cXQoyLiDmjaLnrpfnm7jlr7nmnJ/pmZDvvIjlpoLjgIzpqozmlLblkI4gMTUg5Liq5bel5L2c5pel44CN77yJ5Li65b6F56Gu6K6k5pel5Y6G5o+Q6YaSCjMuIOeUqCBgZ2xtLTUuNGAg5om56YeP5oq95Y+W5bm25a+85Ye6IENTVi9KU09O77yM5L6b5pel5Y6G5oiW6aG555uu566h55CG5bel5YW35a+85YWlCjQuIOWvueOAjOiHquWKqOe7ree6puaPkOWJjemAmuefpeeql+WPo+OAjeWNleeLrOmrmOS6rgoKIyMg6aqM5pS25riF5Y2VCgotIFsgXSDlj7DotKblrZfmrrXlrozmlbTlj6/lr7zlhaUKLSBbIF0g55u45a+55pyf6ZmQ5bey5qCH5rOo6K6h566X5Z+65YeGCi0gWyBdIOiHquWKqOe7ree6pueql+WPo+W3sumrmOS6rgoKIyMg6L6555WM5LiO5ZCI6KeECgotIOebuOWvueacn+mZkOeahOiKguWBh+aXpeinhOWImemcgOS6uuW3peehruiupAotIOWPsOi0puS7heS9nOaPkOmGku+8jOS4jeaehOaIkOWxpee6puehruiupAoKIyMg56S65L6L5oyH5LukCgpgYGB0ZXh0CuS7jui/meS7veWQiOWQjOaKveWPluaJgOacieS7mOasvuOAgeS6pOS7mOWSjOmAmuefpeS5ieWKoe+8jOWvvOWHuiBDU1Yg5bm25qCH5Ye66Ieq5Yqo57ut57qm6YCa55+l5oiq5q2i5pel44CCCmBgYAo=
+---
+name: obligation-tracker
+description: 履约义务与关键日期抽取：付款日、交付日、通知期与续约窗口。
+---
+
+# obligation-tracker
+
+> 履约义务与关键日期抽取：付款日、交付日、通知期与续约窗口。
+
+## 何时触发
+
+合同签署后需要建台账、跟踪履约节点时使用。
+
+## 模型路由
+
+- 首选：[glm-5.4](https://xianyu110.github.io/tryallapi-hub/models/glm-5.4.html)、[deepseek-v4.1-flash-1214](https://xianyu110.github.io/tryallapi-hub/models/deepseek-v4.1-flash-1214.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 抽取所有带日期或触发条件的义务，标准化为 [事项 | 责任方 | 截止日 | 前置条件 | 违约后果]
+2. 换算相对期限（如「验收后 15 个工作日」）为待确认日历提醒
+3. 用 `glm-5.4` 批量抽取并导出 CSV/JSON，供日历或项目管理工具导入
+4. 对「自动续约提前通知窗口」单独高亮
+
+## 验收清单
+
+- [ ] 台账字段完整可导入
+- [ ] 相对期限已标注计算基准
+- [ ] 自动续约窗口已高亮
+
+## 边界与合规
+
+- 相对期限的节假日规则需人工确认
+- 台账仅作提醒，不构成履约确认
+
+## 示例指令
+
+```text
+从这份合同抽取所有付款、交付和通知义务，导出 CSV 并标出自动续约通知截止日。
+```

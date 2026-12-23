@@ -1,1 +1,85 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLlkIjlkIzkuKTniYjmnKzlnLDpgJDmnaHlt67lvILmr5Tlr7nvvJvlj6/pgInosIPnlKggVHJ5QWxsQVBJIOWBmuivreS5iee6p+WkjeaguOOAggoK55So5rOV77yaCiAgICBweXRob24gc2NyaXB0cy9jb250cmFjdF9kaWZmLnB5IG9sZC50eHQgbmV3LnR4dAogICAgZXhwb3J0IFRSWUFMTEFQSV9LRVk9IuS9oOeahOWvhumSpSIKICAgIHB5dGhvbiBzY3JpcHRzL2NvbnRyYWN0X2RpZmYucHkgb2xkLnR4dCBuZXcudHh0IC0tcmV2aWV3IC0tbW9kZWwgY2xhdWRlLW9wdXMtNS02CgrkuI3kvKAgLS1yZXZpZXcg5pe25LiN5Y+R6LW35Lu75L2V572R57uc6K+35rGC44CC6L6T5Ye65LiN5p6E5oiQ5rOV5b6L5oSP6KeB77yM6aG755Sx5omn5Lia5b6L5biI5aSN5qC444CCCiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGRpZmZsaWIKaW1wb3J0IG9zCmltcG9ydCByZQoKQ0xBVVNFID0gcmUuY29tcGlsZShyIig/Ol58XG4pXHMqKOesrFvkuIDkuozkuInlm5vkupTlha3kuIPlhavkuZ3ljYHnmb5cZF0r5p2hfFxkKyg/OlwuXGQrKSpccypb44CBLu+8jl18XChb5LiA5LqM5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2BXGRdK1wpKSIpCgoKZGVmIHNwbGl0X2NsYXVzZXModGV4dCk6CiAgICBwYXJ0cyA9IENMQVVTRS5zcGxpdCh0ZXh0KQogICAgb3V0ID0gW10KICAgIGZvciBpIGluIHJhbmdlKDEsIGxlbihwYXJ0cykgLSAxLCAyKToKICAgICAgICBvdXQuYXBwZW5kKChwYXJ0c1tpXS5zdHJpcCgpLCBwYXJ0c1tpICsgMV0uc3RyaXAoKSkpCiAgICBpZiBub3Qgb3V0IGFuZCB0ZXh0LnN0cmlwKCk6CiAgICAgICAgb3V0LmFwcGVuZCgoIuWFqOaWhyIsIHRleHQuc3RyaXAoKSkpCiAgICByZXR1cm4gb3V0CgoKZGVmIGxvY2FsX2RpZmYob2xkX3RleHQsIG5ld190ZXh0KToKICAgIG9sZCA9IGRpY3Qoc3BsaXRfY2xhdXNlcyhvbGRfdGV4dCkpCiAgICBuZXcgPSBkaWN0KHNwbGl0X2NsYXVzZXMobmV3X3RleHQpKQogICAga2V5cyA9IGxpc3QoZGljdC5mcm9ta2V5cyhsaXN0KG9sZCkgKyBsaXN0KG5ldykpKQogICAgY2hhbmdlZCA9IFtdCiAgICBmb3IgayBpbiBrZXlzOgogICAgICAgIGEsIGIgPSBvbGQuZ2V0KGssICIiKSwgbmV3LmdldChrLCAiIikKICAgICAgICBpZiBhICE9IGI6CiAgICAgICAgICAgIGNoYW5nZWQuYXBwZW5kKChrLCBhLCBiKSkKICAgIHJldHVybiBvbGQsIG5ldywgY2hhbmdlZAoKCmRlZiByZXZpZXcoY2hhbmdlZCwgbW9kZWwpOgogICAgZnJvbSBvcGVuYWkgaW1wb3J0IE9wZW5BSQogICAga2V5ID0gb3MuZW52aXJvbi5nZXQoIlRSWUFMTEFQSV9LRVkiKQogICAgaWYgbm90IGtleToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCItLXJldmlldyDpnIDopoHorr7nva4gVFJZQUxMQVBJX0tFWSIpCiAgICBjbGllbnQgPSBPcGVuQUkoYXBpX2tleT1rZXksIGJhc2VfdXJsPW9zLmVudmlyb24uZ2V0KCJUUllBTExBUElfQkFTRV9VUkwiLCAiaHR0cHM6Ly90cnlhbGxhcGkuY29tL3YxIikpCiAgICBib2R5ID0gIlxuXG4iLmpvaW4oCiAgICAgICAgZiJbe2t9XVxu5pen77yae2Egb3IgJ++8iOaXoO+8iSd9XG7mlrDvvJp7YiBvciAn77yI5peg77yJJ30iIGZvciBrLCBhLCBiIGluIGNoYW5nZWQKICAgIClbOjQwMDAwXQogICAgcmVzcCA9IGNsaWVudC5jaGF0LmNvbXBsZXRpb25zLmNyZWF0ZSgKICAgICAgICBtb2RlbD1tb2RlbCwKICAgICAgICBtZXNzYWdlcz1bCiAgICAgICAgICAgIHsicm9sZSI6ICJzeXN0ZW0iLCAiY29udGVudCI6ICLkvaDmmK/lkIjlkIzlrqHpmIXliqnmiYvjgILku4Xkvp3mja7nu5nlh7rnmoTlt67lvILovpPlh7rooajmoLzvvJpb5p2h5qy+5Y+3fOW3ruW8guexu+Wei3zlvbHlk4186aOO6Zmp562J57qnfOmcgOS6uuW3peehruiupOeCuV3vvIzlj6rlvJXnlKjljp/mlofvvIzkuI3oh4bmtYvvvIzkuI3nu5nlh7rms5Xlvovnu5PorrrjgIIifSwKICAgICAgICAgICAgeyJyb2xlIjogInVzZXIiLCAiY29udGVudCI6IGJvZHl9LAogICAgICAgIF0sCiAgICApCiAgICByZXR1cm4gcmVzcC5jaG9pY2VzWzBdLm1lc3NhZ2UuY29udGVudAoKCmRlZiBtYWluKCk6CiAgICBwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoKQogICAgcC5hZGRfYXJndW1lbnQoIm9sZCIpCiAgICBwLmFkZF9hcmd1bWVudCgibmV3IikKICAgIHAuYWRkX2FyZ3VtZW50KCItLXJldmlldyIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIpCiAgICBwLmFkZF9hcmd1bWVudCgiLS1tb2RlbCIsIGRlZmF1bHQ9ImNsYXVkZS1vcHVzLTUtNiIpCiAgICBhID0gcC5wYXJzZV9hcmdzKCkKICAgIG9sZF90ZXh0ID0gb3BlbihhLm9sZCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICBuZXdfdGV4dCA9IG9wZW4oYS5uZXcsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQogICAgXywgXywgY2hhbmdlZCA9IGxvY2FsX2RpZmYob2xkX3RleHQsIG5ld190ZXh0KQogICAgcHJpbnQoZiLmnaHmrL7mlbDvvIjml6cv5paw77yJ77yae2xlbihzcGxpdF9jbGF1c2VzKG9sZF90ZXh0KSl9IC8ge2xlbihzcGxpdF9jbGF1c2VzKG5ld190ZXh0KSl977yM5a6e6LSo5beu5byC77yae2xlbihjaGFuZ2VkKX0g5p2hIikKICAgIGZvciBrLCBiZWZvcmUsIGFmdGVyIGluIGNoYW5nZWQ6CiAgICAgICAgcHJpbnQoZiJcbj09PSB7a30gPT09IikKICAgICAgICBmb3IgbGluZSBpbiBkaWZmbGliLnVuaWZpZWRfZGlmZihiZWZvcmUuc3BsaXRsaW5lcygpLCBhZnRlci5zcGxpdGxpbmVzKCksIGZyb21maWxlPSJvbGQiLCB0b2ZpbGU9Im5ldyIsIGxpbmV0ZXJtPSIiKToKICAgICAgICAgICAgcHJpbnQobGluZSkKICAgIGlmIGEucmV2aWV3OgogICAgICAgIGlmIG5vdCBjaGFuZ2VkOgogICAgICAgICAgICBwcmludCgi5peg5beu5byC77yM6Lez6L+H5qih5Z6L5aSN5qC444CCIikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgcHJpbnQoIlxuPT09IOaooeWei+ivreS5ieWkjeaguCA9PT0iKQogICAgICAgIHByaW50KHJldmlldyhjaGFuZ2VkLCBhLm1vZGVsKSkKICAgICAgICBwcmludCgiXG7lj4LogIPvvJpodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvIiArIGEubW9kZWwgKyAiLmh0bWwiKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""合同两版本地逐条差异比对；可选调用 TryAllAPI 做语义级复核。
+
+用法：
+    python scripts/contract_diff.py old.txt new.txt
+    export TRYALLAPI_KEY="你的密钥"
+    python scripts/contract_diff.py old.txt new.txt --review --model claude-opus-5-6
+
+不传 --review 时不发起任何网络请求。输出不构成法律意见，须由执业律师复核。
+"""
+import argparse
+import difflib
+import os
+import re
+
+CLAUSE = re.compile(r"(?:^|\n)\s*(第[一二三四五六七八九十百\d]+条|\d+(?:\.\d+)*\s*[、.．]|\([一二三四五六七八九十\d]+\))")
+
+
+def split_clauses(text):
+    parts = CLAUSE.split(text)
+    out = []
+    for i in range(1, len(parts) - 1, 2):
+        out.append((parts[i].strip(), parts[i + 1].strip()))
+    if not out and text.strip():
+        out.append(("全文", text.strip()))
+    return out
+
+
+def local_diff(old_text, new_text):
+    old = dict(split_clauses(old_text))
+    new = dict(split_clauses(new_text))
+    keys = list(dict.fromkeys(list(old) + list(new)))
+    changed = []
+    for k in keys:
+        a, b = old.get(k, ""), new.get(k, "")
+        if a != b:
+            changed.append((k, a, b))
+    return old, new, changed
+
+
+def review(changed, model):
+    from openai import OpenAI
+    key = os.environ.get("TRYALLAPI_KEY")
+    if not key:
+        raise SystemExit("--review 需要设置 TRYALLAPI_KEY")
+    client = OpenAI(api_key=key, base_url=os.environ.get("TRYALLAPI_BASE_URL", "https://tryallapi.com/v1"))
+    body = "\n\n".join(
+        f"[{k}]\n旧：{a or '（无）'}\n新：{b or '（无）'}" for k, a, b in changed
+    )[:40000]
+    resp = client.chat.completions.create(
+        model=model,
+        messages=[
+            {"role": "system", "content": "你是合同审阅助手。仅依据给出的差异输出表格：[条款号|差异类型|影响|风险等级|需人工确认点]，只引用原文，不臆测，不给出法律结论。"},
+            {"role": "user", "content": body},
+        ],
+    )
+    return resp.choices[0].message.content
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("old")
+    p.add_argument("new")
+    p.add_argument("--review", action="store_true")
+    p.add_argument("--model", default="claude-opus-5-6")
+    a = p.parse_args()
+    old_text = open(a.old, encoding="utf-8").read()
+    new_text = open(a.new, encoding="utf-8").read()
+    _, _, changed = local_diff(old_text, new_text)
+    print(f"条款数（旧/新）：{len(split_clauses(old_text))} / {len(split_clauses(new_text))}，实质差异：{len(changed)} 条")
+    for k, before, after in changed:
+        print(f"\n=== {k} ===")
+        for line in difflib.unified_diff(before.splitlines(), after.splitlines(), fromfile="old", tofile="new", lineterm=""):
+            print(line)
+    if a.review:
+        if not changed:
+            print("无差异，跳过模型复核。")
+            return
+        print("\n=== 模型语义复核 ===")
+        print(review(changed, a.model))
+        print("\n参考：https://xianyu110.github.io/tryallapi-hub/models/" + a.model + ".html")
+
+
+if __name__ == "__main__":
+    main()

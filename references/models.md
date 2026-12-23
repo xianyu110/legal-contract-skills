@@ -1,1 +1,15 @@
-IyDms5XlvovlnLrmma/mqKHlnovot6/nlLHpgJ/mn6XvvIhUcnlBbGxBUEkg5a6e5rWL5b+r54WnIDIwMjYtMTItMjPvvIkKCnwg5qih5Z6LIElEIHwg5Y6C5ZWGIHwg5LiK5p625pel5pyfIHwgdW5pdF9wcmljZSB8IOWIhue7hOWAjeeOhyjlhaUv5Ye6KSB8IOmAguWQiOWcuuaZryB8IOWunua1i+S4k+mhtSB8CnwtLS18LS0tfC0tLXwtLS06fC0tLXwtLS18LS0tfAp8IGBjbGF1ZGUtb3B1cy01LTZgIHwgQW50aHJvcGljIHwgMjAyNi0xMi0yMiB8ICQ0IHwgMiAvIDUgfCDlr7nor50s5bel5YW3LOivhuWbvizogZTnvZEgfCBb5p+l55yLXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLW9wdXMtNS02Lmh0bWwpIHwKfCBgY2xhdWRlLXNvbm5ldC01LTZgIHwgQW50aHJvcGljIHwgMjAyNi0xMi0yMiB8ICQyIHwgMSAvIDUgfCDlr7nor50s6K+G5Zu+LOW3peWFtyzogZTnvZEgfCBb5p+l55yLXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLXNvbm5ldC01LTYuaHRtbCkgfAp8IGBkZWVwc2Vlay12NC4xLWZsYXNoLTEyMTRgIHwgRGVlcFNlZWsgfCAyMDI2LTEyLTE2IHwgJDAuMyB8IDAuMTUgLyA0IHwg5a+56K+dLOW3peWFtyzmgJ3ogIMs6K+G5Zu+LDFNIHwgW+afpeeci10oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2RlZXBzZWVrLXY0LjEtZmxhc2gtMTIxNC5odG1sKSB8CnwgYGdwdC02LjMtYXN0cmFgIHwgT3BlbkFJIHwgMjAyNi0xMi0xMiB8ICQ4IHwgNCAvIDUgfCDlr7nor50s5bel5YW3LOivhuWbvizmgJ3ogIMsMU0s6IGU572RIHwgW+afpeeci10oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2dwdC02LjMtYXN0cmEuaHRtbCkgfAp8IGBnbG0tNS40YCB8IENoYXRHTE0gfCAyMDI2LTEyLTAyIHwgJDEuNCB8IDAuNyAvIDMuMTQyODU3MTQyODYgfCDlr7nor50s5bel5YW3LOivhuWbviB8IFvmn6XnnItdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nbG0tNS40Lmh0bWwpIHwKCiMjIOWPo+W+hOaPkOmGkgoK5a6e6ZmF5omj6LS5ID0gYHVuaXRfcHJpY2VgIMOXIOS7pOeJjOWIhue7hOWAjeeOh+OAgumVv+WQiOWQjOW7uuiuruWFiOeUqOS9juaIkOacrOaooeWei+WBmuWIh+adoeS4juWIneetm++8iGBkZWVwc2Vlay12NC4xLWZsYXNoLTEyMTRgIC8gYGdsbS01LjRg77yJ77yM5YWz6ZSu5p2h5qy+5LiO6ZmE5Lu25Lqk5Y+J5a6h6K6h5YaN5Lqk57uZIGBjbGF1ZGUtb3B1cy01LTZg44CCCgoqKuWQiOinhOi+ueeVjCoq77ya5pys5LuT5bqT5YWo6YOoIHNraWxsIOS7heeUqOS6juaWh+acrOi+heWKqeaVtOeQhu+8jOS4jeaehOaIkOazleW+i+aEj+inge+8m+S4iuS8oOWQiOWQjOWJjeivt+iEseaVj++8jOmHjeimgee7k+iuuuW/hemhu+eUseaJp+S4muW+i+W4iOWkjeaguOOAggo=
+# 法律场景模型路由速查（TryAllAPI 实测快照 2026-12-23）
+
+| 模型 ID | 厂商 | 上架日期 | unit_price | 分组倍率(入/出) | 适合场景 | 实测专页 |
+|---|---|---|---:|---|---|---|
+| `claude-opus-5-6` | Anthropic | 2026-12-22 | $4 | 2 / 5 | 对话,工具,识图,联网 | [查看](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html) |
+| `claude-sonnet-5-6` | Anthropic | 2026-12-22 | $2 | 1 / 5 | 对话,识图,工具,联网 | [查看](https://xianyu110.github.io/tryallapi-hub/models/claude-sonnet-5-6.html) |
+| `deepseek-v4.1-flash-1214` | DeepSeek | 2026-12-16 | $0.3 | 0.15 / 4 | 对话,工具,思考,识图,1M | [查看](https://xianyu110.github.io/tryallapi-hub/models/deepseek-v4.1-flash-1214.html) |
+| `gpt-6.3-astra` | OpenAI | 2026-12-12 | $8 | 4 / 5 | 对话,工具,识图,思考,1M,联网 | [查看](https://xianyu110.github.io/tryallapi-hub/models/gpt-6.3-astra.html) |
+| `glm-5.4` | ChatGLM | 2026-12-02 | $1.4 | 0.7 / 3.14285714286 | 对话,工具,识图 | [查看](https://xianyu110.github.io/tryallapi-hub/models/glm-5.4.html) |
+
+## 口径提醒
+
+实际扣费 = `unit_price` × 令牌分组倍率。长合同建议先用低成本模型做切条与初筛（`deepseek-v4.1-flash-1214` / `glm-5.4`），关键条款与附件交叉审计再交给 `claude-opus-5-6`。
+
+**合规边界**：本仓库全部 skill 仅用于文本辅助整理，不构成法律意见；上传合同前请脱敏，重要结论必须由执业律师复核。

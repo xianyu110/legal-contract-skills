@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IHByb2N1cmVtZW50LWNvbnRyYWN0CmRlc2NyaXB0aW9uOiDph4fotK3kuI7kvpvlupTllYblkIjlkIzlrqHmn6XvvJrkuqTku5jpqozmlLbjgIHotKjkv53jgIHku5jmrL7oioLngrnkuI7ov53nuqbmlZHmtY7jgIIKLS0tCgojIHByb2N1cmVtZW50LWNvbnRyYWN0Cgo+IOmHh+i0reS4juS+m+W6lOWVhuWQiOWQjOWuoeafpe+8muS6pOS7mOmqjOaUtuOAgei0qOS/neOAgeS7mOasvuiKgueCueS4jui/nee6puaVkea1juOAggoKIyMg5L2V5pe26Kem5Y+RCgrnlKjmiLfopoHnrb7ph4fotK3jgIHlpJbljIXmiJbkvpvlupTllYbljY/orq7ml7bkvb/nlKjjgIIKCiMjIOaooeWei+i3r+eUsQoKLSDpppbpgInvvJpbY2xhdWRlLW9wdXMtNS02XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLW9wdXMtNS02Lmh0bWwp44CBW2NsYXVkZS1zb25uZXQtNS02XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLXNvbm5ldC01LTYuaHRtbCkKLSBCYXNlIFVSTO+8mmBodHRwczovL3RyeWFsbGFwaS5jb20vdjFg77yI5Zu95YaF6IqC54K5IGBodHRwczovL2FwaS50cnlhbGxhcGkuY29tL3YxYO+8iQotIOiuoei0ueWPo+W+hO+8muWunumZheaJo+i0uSA9IGB1bml0X3ByaWNlYCDDlyDku6TniYzliIbnu4TlgI3njofvvIzor6bop4HlkITmqKHlnovlrp7mtYvkuJPpobXvvJvpn7PpopEv5a6e5pe257G75qih5Z6L5aSa5L2/55So5LiT55So56uv54K577yIVGV4dCB0byBzcGVlY2ggLyBTcGVlY2ggdG8gdGV4dCAvIHJlYWx0aW1lIC8gQXN5bmMgc3BlZWNo77yJ77yMKirosIPnlKjliY3liqHlv4XmoLjlr7nmqKHlnovkuJPpobXliJflh7rnmoTmlK/mjIHnq6/ngrkqKu+8jOS4jeimgem7mOiupOWll+eUqCBgL3YxL2NoYXQvY29tcGxldGlvbnNg44CCCgojIyDlt6XkvZzmtYEKCjEuIOaguOWvueagh+eahOinhOagvOOAgeS6pOS7mOaXtumXtOOAgemqjOaUtuagh+WHhuS4juW8guiuruacnwoyLiDmo4Dmn6Xku5jmrL7oioLngrnmmK/lkKbkuI7pqozmlLbmjILpkqnjgIHotKjkv53mnJ/kuI7llK7lkI7lk43lupQgU0xBCjMuIOWuoeafpei/nee6pumHkeS4iumZkOOAgeino+mZpOadg+OAgei9rOWMhemZkOWItuS4juefpeivhuS6p+adg+W9kuWxngo0LiDnlKggYGNsYXVkZS1vcHVzLTUtNmAg5rGH5oC76LCI5Yik5LyY5YWI57qn5LiO5pu/5Luj5p2h5qy+CgojIyDpqozmlLbmuIXljZUKCi0gWyBdIOmqjOaUtuagh+WHhuWPr+mHj+WMlgotIFsgXSDku5jmrL7kuI7pqozmlLblt7Lnu5HlrpoKLSBbIF0g6L+d57qm5pWR5rWO5Y+M5ZCR5bmz6KGhCgojIyDovrnnlYzkuI7lkIjop4QKCi0g5LiN5p6E5oiQ5rOV5b6L5oSP6KeBCi0g5raJ5Y+K5aSn6aKd6YeH6LSt5oiW5YWz6ZSu5L6b5bqU5ZWG6ZyA5b6L5biI5LiO5Lia5Yqh5YWx5ZCM56Gu6K6kCgojIyDnpLrkvovmjIfku6QKCmBgYHRleHQK5a6h6L+Z5Lu96K6+5aSH6YeH6LSt5ZCI5ZCM77yM6YeN54K555yL6aqM5pS244CB5LuY5qy+44CB6LSo5L+d5ZKM6L+d57qm6YeR5p2h5qy+5piv5ZCm5YGP6KKS5L6b5bqU5ZWG44CCCmBgYAo=
+---
+name: procurement-contract
+description: 采购与供应商合同审查：交付验收、质保、付款节点与违约救济。
+---
+
+# procurement-contract
+
+> 采购与供应商合同审查：交付验收、质保、付款节点与违约救济。
+
+## 何时触发
+
+用户要签采购、外包或供应商协议时使用。
+
+## 模型路由
+
+- 首选：[claude-opus-5-6](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html)、[claude-sonnet-5-6](https://xianyu110.github.io/tryallapi-hub/models/claude-sonnet-5-6.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 核对标的规格、交付时间、验收标准与异议期
+2. 检查付款节点是否与验收挂钩、质保期与售后响应 SLA
+3. 审查违约金上限、解除权、转包限制与知识产权归属
+4. 用 `claude-opus-5-6` 汇总谈判优先级与替代条款
+
+## 验收清单
+
+- [ ] 验收标准可量化
+- [ ] 付款与验收已绑定
+- [ ] 违约救济双向平衡
+
+## 边界与合规
+
+- 不构成法律意见
+- 涉及大额采购或关键供应商需律师与业务共同确认
+
+## 示例指令
+
+```text
+审这份设备采购合同，重点看验收、付款、质保和违约金条款是否偏袒供应商。
+```

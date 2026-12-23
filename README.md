@@ -1,1 +1,95 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCiMg4pqW77iPIExlZ2FsIENvbnRyYWN0IFNraWxscwoKKioxMiDkuKrlkIjlkIzlrqHmn6UgLyDlkIjop4QgQWdlbnQgU2tpbGxzIMK3IOadoeasvuavlOWvuSDCtyDpmYTku7bkuqTlj4nmoLjmn6Ugwrcg6aOO6Zmp5YiG57qnIMK3IOe6oue6v+eovyoqCgpbIVtBZ2VudCBTa2lsbHNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQWdlbnQlMjBTa2lsbHMtMTItOGI1Y2Y2KV0oIy1za2lsbHMtLeaKgOiDveWIl+ihqCkKWyFbQ2xhdWRlIENvZGVdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQ2xhdWRlJTIwQ29kZS1yZWFkeS1kOTc3NTcpXSgjLeWuieijhSkKWyFbQ29kZXhdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQ29kZXgtcmVhZHktMTExMTExKV0oIy3lronoo4UpClshW0N1cnNvcl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9DdXJzb3ItcmVhZHktMjU2M2ViKV0oIy3lronoo4UpClshW09wdXMgNS42XShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL2NsYXVkZS0tb3B1cy0tNS0tNi1BQSUyMDY1LjAlMjAlMjMxLWUxMWQ0OCldKCMt5qih5Z6L6Lev55SxKQpbIVtMaWNlbnNlOiBNSVRdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvTGljZW5zZS1NSVQteWVsbG93LnN2ZyldKExJQ0VOU0UpCgpb5Lit5paHXSgjLeS4reaWhykgwrcgW0VuZ2xpc2hdKCMtZW5nbGlzaCkgwrcgW1NraWxscyDliJfooahdKCMtc2tpbGxzLS3mioDog73liJfooagpIMK3IFvmqKHlnovot6/nlLFdKCMt5qih5Z6L6Lev55SxKQoKPC9kaXY+CgotLS0KCiMjIPCfh6jwn4ezIOS4reaWhwoKPiAjIyMg8J+agCDlnKjlk6rph4znlKjvvIjlt7Llrp7mtYvlj6/nlKjvvIkKPgo+IC0gKipUcnlBbGxBUEkg57uf5LiA5YWl5Y+jKirvvJo8aHR0cHM6Ly90cnlhbGxhcGkuY29tLz4g77yIT3BlbkFJIOWFvOWuue+8jGBodHRwczovL3RyeWFsbGFwaS5jb20vdjFg77yb5Zu95YaF6IqC54K5IGBodHRwczovL2FwaS50cnlhbGxhcGkuY29tL3YxYO+8iQo+IC0gKioyNzgg5qih5Z6L5a6e5rWL5rGH5oC7KirvvJo8aHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvPiDvvZwgW+azleW+i+WcuuaZr+aooeWei+mAn+afpV0ocmVmZXJlbmNlcy9tb2RlbHMubWQpCj4gLSAqKuaguOW/g+aooeWei+S4k+mhtSoq77yaW2NsYXVkZS1vcHVzLTUtNl0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1vcHVzLTUtNi5odG1sKSDCtyBbZGVlcHNlZWstdjQuMS1mbGFzaC0xMjE0XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZGVlcHNlZWstdjQuMS1mbGFzaC0xMjE0Lmh0bWwpCgrmiorjgIzlrqHkuIDku73lkIjlkIzjgI3mi4bmiJAgMTIg5Liq5Y+v5Y2V54us5a6J6KOF55qEIEFnZW50IFNraWxs77ya5YWI5pys5Zyw5YiH5p2h5LiO57KX5q+U5a+577yM5YaN55So6ZW/5LiK5LiL5paH5qih5Z6L5YGa6K+t5LmJ57qn6aOO6Zmp5Yik5a6a5LiO6ZmE5Lu25Lqk5Y+J5qC45p+l77yM5pyA5ZCO6L6T5Ye6KirluKbljp/mloflh7rlpITnmoTpo47pmanooajjgIHnuqLnur/mm7/mjaLmnaHmrL7lkozkuIDpobXnurjkuJrliqHmkZjopoEqKuOAggoK54G15oSf5p2l5rqQ77yaMjAyNi0xMi0yMiDlj5HluIPnmoQgQ2xhdWRlIE9wdXMgNS42IOWcqOWFrOW8gOa8lOekuuS4reafpemBjeS6huS4gOS7vei0t+asvuWNj+iurueahOWOhuasoeS/ruiuou+8jOi/nuWPquWHuueOsOWcqOmZhOS7tumHjOeahOS/ruiuouaWh+S7tuS5n+ayoeiQveS4i++8jOWPkeeOsOWvueWkluaKq+mcsuS4juWNj+iurue6puWumuWtmOWcqOWHuuWFpe+8m2BhdHRhY2htZW50LWNyb3NzLWNoZWNrYCDljbPmjInov5nkuIDlt6XkvZzmtYHmir3osaHjgIIKCj4g4pqg77iPICoq6YeN6KaB5YWN6LSjKirvvJrmnKzku5PlupPmiYDmnIkgc2tpbGwg5LuF55So5LqO5paH5pys6L6F5Yqp5pW055CG5LiO6aOO6Zmp5o+Q56S677yMKirkuI3mnoTmiJDms5XlvovmhI/op4EqKu+8jOS4jeiDveabv+S7o+aJp+S4muW+i+W4iOWuoemYheOAguS4iuS8oOWQiOWQjOWJjeivt+iEseaVj++8jOWIh+WLv+aPkOS6pOecn+WuniBBUEkgS2V5IOaIluacquiEseaVj+eahOWVhuS4muenmOWvhuOAggoKIyMjIOKaoSDkuIDooYzlronoo4UKCmBgYGJhc2gKbnB4IHNraWxscyBhZGQgeGlhbnl1MTEwL2xlZ2FsLWNvbnRyYWN0LXNraWxscwpgYGAKCuaJi+WKqOWuieijhe+8muWkjeWItuWIsCBgfi8uY2xhdWRlL3NraWxscy9g77yIQ2xhdWRlIENvZGXvvInjgIFgfi8uY29kZXgvc2tpbGxzL2DvvIhDb2RleO+8ieaIliBgLmN1cnNvci9za2lsbHMvYO+8iEN1cnNvcu+8ieOAggoKIyMjIFNraWxscyDliJfooagKCnwgIyB8IFNraWxsIHwg6Kej5Yaz5LuA5LmI6Zeu6aKYIHwKfC0tLXwtLS18LS0tfAp8IDEgfCBbYGNsYXVzZS1kaWZmYF0oc2tpbGxzL2NsYXVzZS1kaWZmL1NLSUxMLm1kKSB8IOS4pOeJiOWQiOWQjOmAkOadoeW3ruW8guihqCB8CnwgMiB8IFtgcmlzay1mbGFnZ2luZ2BdKHNraWxscy9yaXNrLWZsYWdnaW5nL1NLSUxMLm1kKSB8IOi0o+S7u+S4iumZkOOAgei/nee6pumHkeOAgeino+mZpOadg+etiemjjumZqeWIhue6pyB8CnwgMyB8IFtgYXR0YWNobWVudC1jcm9zcy1jaGVja2BdKHNraWxscy9hdHRhY2htZW50LWNyb3NzLWNoZWNrL1NLSUxMLm1kKSB8IOS4u+WNj+iuriAvIOmZhOS7tiAvIOWOhuasoeS/ruiuouS4gOiHtOaAp+aguOafpSB8CnwgNCB8IFtgbmRhLXJldmlld2BdKHNraWxscy9uZGEtcmV2aWV3L1NLSUxMLm1kKSB8IOS/neWvhuWNj+iuruiMg+WbtOOAgeacn+mZkOOAgeS+i+WkluS4jue6oue6vyB8CnwgNSB8IFtgZW1wbG95bWVudC1jb250cmFjdGBdKHNraWxscy9lbXBsb3ltZW50LWNvbnRyYWN0L1NLSUxMLm1kKSB8IOWKs+WKqOWQiOWQjOivleeUqOacn+OAgeernuS4muOAgeW3peaXtuWQiOinhOajgOafpSB8CnwgNiB8IFtgcHJvY3VyZW1lbnQtY29udHJhY3RgXShza2lsbHMvcHJvY3VyZW1lbnQtY29udHJhY3QvU0tJTEwubWQpIHwg6YeH6LSt5ZCI5ZCM6aqM5pS244CB5LuY5qy+44CB6LSo5L+d5LiO6L+d57qm5pWR5rWOIHwKfCA3IHwgW2BpbnZlc3RtZW50LXRlcm1zaGVldGBdKHNraWxscy9pbnZlc3RtZW50LXRlcm1zaGVldC9TS0lMTC5tZCkgfCBUZXJtIFNoZWV0IOimgeeCueaPkOWPluS4juWkmuS7veWvueavlCB8CnwgOCB8IFtgY29tcGxpYW5jZS1jaGVja2xpc3RgXShza2lsbHMvY29tcGxpYW5jZS1jaGVja2xpc3QvU0tJTEwubWQpIHwg5LiK57q/5aSH5qGI44CB5Liq5L+d5rOV5LiO55Sf5oiQ5byPIEFJIOWQiOinhOa4heWNlSB8CnwgOSB8IFtgY29udHJhY3Qtc3VtbWFyeWBdKHNraWxscy9jb250cmFjdC1zdW1tYXJ5L1NLSUxMLm1kKSB8IOS4gOmhtee6uOaRmOimgeS4juW+heaLjeadv+mXrumimCB8CnwgMTAgfCBbYG9ibGlnYXRpb24tdHJhY2tlcmBdKHNraWxscy9vYmxpZ2F0aW9uLXRyYWNrZXIvU0tJTEwubWQpIHwg5bGl57qm5LmJ5Yqh44CB5YWz6ZSu5pel5pyf5LiO57ut57qm56qX5Y+j5Y+w6LSmIHwKfCAxMSB8IFtgcmVkbGluZS1kcmFmdGluZ2BdKHNraWxscy9yZWRsaW5lLWRyYWZ0aW5nL1NLSUxMLm1kKSB8IOe6oue6v+abv+aNouadoeasvuOAgeeQhueUseS4jumAgOiuqeaWueahiCB8CnwgMTIgfCBbYGxlZ2FsLXJlc2VhcmNoLW5vdGVzYF0oc2tpbGxzL2xlZ2FsLXJlc2VhcmNoLW5vdGVzL1NLSUxMLm1kKSB8IOazleadoeS4juWFrOW8gOWIpOS+i+ajgOe0oueslOiusO+8iOS6uuW3peWkjeaguO+8iSB8CgojIyMg5qih5Z6L6Lev55SxCgotIOWFs+mUruadoeasvuOAgemZhOS7tuS6pOWPieWuoeiuoeOAgee6oue6v+i1t+iNie+8mltgY2xhdWRlLW9wdXMtNS02YF0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1vcHVzLTUtNi5odG1sKe+8iEFBIOaZuuiDveaMh+aVsCA2NS4wIOesrCAx77yJCi0g5pel5bi45a6h5p+l44CB5pGY6KaB5LiO5Lia5Yqh5rKf6YCa77yaW2BjbGF1ZGUtc29ubmV0LTUtNmBdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9jbGF1ZGUtc29ubmV0LTUtNi5odG1sKQotIOWIh+adoS/liJ3nrZsv5ZCI6KeE5riF5Y2V5Yid56i/77yaW2BkZWVwc2Vlay12NC4xLWZsYXNoLTEyMTRgXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZGVlcHNlZWstdjQuMS1mbGFzaC0xMjE0Lmh0bWwpIMK3IFtgZ2xtLTUuNGBdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nbG0tNS40Lmh0bWwpCi0g6IGU572R5rOV5p2h5qOA57Si77yaW2BncHQtNi4zLWFzdHJhYF0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2dwdC02LjMtYXN0cmEuaHRtbCnvvIjmo4DntKLnu5Pmnpzlv4Xpobvkurrlt6XlnKjlrpjmlrnmuKDpgZPlpI3moLjvvIkKCiMjIyDmnKzlnLDlt67lvIIgKyDmqKHlnovlpI3moLgKCmBgYGJhc2gKZXhwb3J0IFRSWUFMTEFQSV9LRVk9IuS9oOeahOWvhumSpSIKcHl0aG9uIHNjcmlwdHMvY29udHJhY3RfZGlmZi5weSBvbGQudHh0IG5ldy50eHQgLS1yZXZpZXcKYGBgCgrkuI3kvKAgYC0tcmV2aWV3YCDml7blj6rlgZrnuq/mnKzlnLAgYGRpZmZsaWJgIOavlOWvue+8jOS4jeWPkemAgeS7u+S9lee9kee7nOivt+axguOAggoKIyMjIOWunua1i+WFpeWPoyAvIFRyeUFsbEFQSQoKLSDwn5OKIFsyNzgg5qih5Z6L5a6e5rWL5rGH5oC756uZXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi8pCi0g8J+UjiBbY2xhdWRlLW9wdXMtNS02IOWunua1i+S4k+mhtV0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1vcHVzLTUtNi5odG1sKQotIPCflI4gW2NsYXVkZS1zb25uZXQtNS02IOWunua1i+S4k+mhtV0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1zb25uZXQtNS02Lmh0bWwpCi0g8J+MkCBbVHJ5QWxsQVBJIOaooeWei+W5v+Wcul0oaHR0cHM6Ly90cnlhbGxhcGkuY29tL3ByaWNpbmcpCgojIyMg6IGU57O75LiO5YWN6LSjCgrpnZ7lrpjmlrnnpL7ljLrmlbTnkIbvvIzkuI4gQW50aHJvcGljIC8gT3BlbkFJIC8gRGVlcFNlZWsg562J5Y6C5ZWG5peg5YWz77yb5LiN5p6E5oiQ5rOV5b6L5oSP6KeB44CC5Y+N6aaI6K+355SoIFtHaXRIdWIgSXNzdWUg6IGU57O76KGo5Y2VXShodHRwczovL2dpdGh1Yi5jb20veGlhbnl1MTEwL2xlZ2FsLWNvbnRyYWN0LXNraWxscy9pc3N1ZXMvbmV3P3RlbXBsYXRlPWNvbnRhY3QueW1sKeOAggoKLS0tCgojIyDwn4es8J+HpyBFbmdsaXNoCgoxMiBpbnN0YWxsYWJsZSBBZ2VudCBTa2lsbHMgZm9yIGNvbnRyYWN0IHJldmlldyBhbmQgY29tcGxpYW5jZSB3b3JrZmxvd3M6IGNsYXVzZSBkaWZmLCByaXNrIGZsYWdnaW5nLCBhdHRhY2htZW50IGNyb3NzLWNoZWNraW5nLCBOREEgLyBlbXBsb3ltZW50IC8gcHJvY3VyZW1lbnQgcmV2aWV3LCB0ZXJtIHNoZWV0IGV4dHJhY3Rpb24sIGNvbXBsaWFuY2UgY2hlY2tsaXN0LCBvbmUtcGFnZSBzdW1tYXJ5LCBvYmxpZ2F0aW9uIHRyYWNrZXIsIHJlZGxpbmUgZHJhZnRpbmcsIGFuZCBsZWdhbCByZXNlYXJjaCBub3Rlcy4KCi0gKipJbnN0YWxsKio6IGBucHggc2tpbGxzIGFkZCB4aWFueXUxMTAvbGVnYWwtY29udHJhY3Qtc2tpbGxzYAotICoqVmVyaWZpZWQgbW9kZWwgaHViKio6IFsyNzgtbW9kZWwgaHViXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi8pIMK3IFttb2RlbCByb3V0aW5nXShyZWZlcmVuY2VzL21vZGVscy5tZCkgwrcgYGh0dHBzOi8vdHJ5YWxsYXBpLmNvbS92MWAKLSAqKkRpc2NsYWltZXIqKjogaW5mb3JtYXRpb25hbCBhc3Npc3RhbmNlIG9ubHksIG5vdCBsZWdhbCBhZHZpY2UuCi0gKipDb250YWN0Kio6IFtHaXRIdWIgSXNzdWUgZm9ybV0oaHR0cHM6Ly9naXRodWIuY29tL3hpYW55dTExMC9sZWdhbC1jb250cmFjdC1za2lsbHMvaXNzdWVzL25ldz90ZW1wbGF0ZT1jb250YWN0LnltbCkuCg==
+<div align="center">
+
+# ⚖️ Legal Contract Skills
+
+**12 个合同审查 / 合规 Agent Skills · 条款比对 · 附件交叉核查 · 风险分级 · 红线稿**
+
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-12-8b5cf6)](#-skills--技能列表)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-d97757)](#-安装)
+[![Codex](https://img.shields.io/badge/Codex-ready-111111)](#-安装)
+[![Cursor](https://img.shields.io/badge/Cursor-ready-2563eb)](#-安装)
+[![Opus 5.6](https://img.shields.io/badge/claude--opus--5--6-AA%2065.0%20%231-e11d48)](#-模型路由)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[中文](#-中文) · [English](#-english) · [Skills 列表](#-skills--技能列表) · [模型路由](#-模型路由)
+
+</div>
+
+---
+
+## 🇨🇳 中文
+
+> ### 🚀 在哪里用（已实测可用）
+>
+> - **TryAllAPI 统一入口**：<https://tryallapi.com/> （OpenAI 兼容，`https://tryallapi.com/v1`；国内节点 `https://api.tryallapi.com/v1`）
+> - **278 模型实测汇总**：<https://xianyu110.github.io/tryallapi-hub/> ｜ [法律场景模型速查](references/models.md)
+> - **核心模型专页**：[claude-opus-5-6](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html) · [deepseek-v4.1-flash-1214](https://xianyu110.github.io/tryallapi-hub/models/deepseek-v4.1-flash-1214.html)
+
+把「审一份合同」拆成 12 个可单独安装的 Agent Skill：先本地切条与粗比对，再用长上下文模型做语义级风险判定与附件交叉核查，最后输出**带原文出处的风险表、红线替换条款和一页纸业务摘要**。
+
+灵感来源：2026-12-22 发布的 Claude Opus 5.6 在公开演示中查遍了一份贷款协议的历次修订，连只出现在附件里的修订文件也没落下，发现对外披露与协议约定存在出入；`attachment-cross-check` 即按这一工作流抽象。
+
+> ⚠️ **重要免责**：本仓库所有 skill 仅用于文本辅助整理与风险提示，**不构成法律意见**，不能替代执业律师审阅。上传合同前请脱敏，切勿提交真实 API Key 或未脱敏的商业秘密。
+
+### ⚡ 一行安装
+
+```bash
+npx skills add xianyu110/legal-contract-skills
+```
+
+手动安装：复制到 `~/.claude/skills/`（Claude Code）、`~/.codex/skills/`（Codex）或 `.cursor/skills/`（Cursor）。
+
+### Skills 列表
+
+| # | Skill | 解决什么问题 |
+|---|---|---|
+| 1 | [`clause-diff`](skills/clause-diff/SKILL.md) | 两版合同逐条差异表 |
+| 2 | [`risk-flagging`](skills/risk-flagging/SKILL.md) | 责任上限、违约金、解除权等风险分级 |
+| 3 | [`attachment-cross-check`](skills/attachment-cross-check/SKILL.md) | 主协议 / 附件 / 历次修订一致性核查 |
+| 4 | [`nda-review`](skills/nda-review/SKILL.md) | 保密协议范围、期限、例外与红线 |
+| 5 | [`employment-contract`](skills/employment-contract/SKILL.md) | 劳动合同试用期、竞业、工时合规检查 |
+| 6 | [`procurement-contract`](skills/procurement-contract/SKILL.md) | 采购合同验收、付款、质保与违约救济 |
+| 7 | [`investment-termsheet`](skills/investment-termsheet/SKILL.md) | Term Sheet 要点提取与多份对比 |
+| 8 | [`compliance-checklist`](skills/compliance-checklist/SKILL.md) | 上线备案、个保法与生成式 AI 合规清单 |
+| 9 | [`contract-summary`](skills/contract-summary/SKILL.md) | 一页纸摘要与待拍板问题 |
+| 10 | [`obligation-tracker`](skills/obligation-tracker/SKILL.md) | 履约义务、关键日期与续约窗口台账 |
+| 11 | [`redline-drafting`](skills/redline-drafting/SKILL.md) | 红线替换条款、理由与退让方案 |
+| 12 | [`legal-research-notes`](skills/legal-research-notes/SKILL.md) | 法条与公开判例检索笔记（人工复核） |
+
+### 模型路由
+
+- 关键条款、附件交叉审计、红线起草：[`claude-opus-5-6`](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html)（AA 智能指数 65.0 第 1）
+- 日常审查、摘要与业务沟通：[`claude-sonnet-5-6`](https://xianyu110.github.io/tryallapi-hub/models/claude-sonnet-5-6.html)
+- 切条/初筛/合规清单初稿：[`deepseek-v4.1-flash-1214`](https://xianyu110.github.io/tryallapi-hub/models/deepseek-v4.1-flash-1214.html) · [`glm-5.4`](https://xianyu110.github.io/tryallapi-hub/models/glm-5.4.html)
+- 联网法条检索：[`gpt-6.3-astra`](https://xianyu110.github.io/tryallapi-hub/models/gpt-6.3-astra.html)（检索结果必须人工在官方渠道复核）
+
+### 本地差异 + 模型复核
+
+```bash
+export TRYALLAPI_KEY="你的密钥"
+python scripts/contract_diff.py old.txt new.txt --review
+```
+
+不传 `--review` 时只做纯本地 `difflib` 比对，不发送任何网络请求。
+
+### 实测入口 / TryAllAPI
+
+- 📊 [278 模型实测汇总站](https://xianyu110.github.io/tryallapi-hub/)
+- 🔎 [claude-opus-5-6 实测专页](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html)
+- 🔎 [claude-sonnet-5-6 实测专页](https://xianyu110.github.io/tryallapi-hub/models/claude-sonnet-5-6.html)
+- 🌐 [TryAllAPI 模型广场](https://tryallapi.com/pricing)
+
+### 联系与免责
+
+非官方社区整理，与 Anthropic / OpenAI / DeepSeek 等厂商无关；不构成法律意见。反馈请用 [GitHub Issue 联系表单](https://github.com/xianyu110/legal-contract-skills/issues/new?template=contact.yml)。
+
+---
+
+## 🇬🇧 English
+
+12 installable Agent Skills for contract review and compliance workflows: clause diff, risk flagging, attachment cross-checking, NDA / employment / procurement review, term sheet extraction, compliance checklist, one-page summary, obligation tracker, redline drafting, and legal research notes.
+
+- **Install**: `npx skills add xianyu110/legal-contract-skills`
+- **Verified model hub**: [278-model hub](https://xianyu110.github.io/tryallapi-hub/) · [model routing](references/models.md) · `https://tryallapi.com/v1`
+- **Disclaimer**: informational assistance only, not legal advice.
+- **Contact**: [GitHub Issue form](https://github.com/xianyu110/legal-contract-skills/issues/new?template=contact.yml).

@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IGNsYXVzZS1kaWZmCmRlc2NyaXB0aW9uOiDlkIjlkIzmnaHmrL7pgJDmnaHmr5Tlr7nkuI7lt67lvILooajovpPlh7rvvJrkuLvljY/orq4gdnMg5L+u6K6i56i/IHZzIOmZhOS7tuOAggotLS0KCiMgY2xhdXNlLWRpZmYKCj4g5ZCI5ZCM5p2h5qy+6YCQ5p2h5q+U5a+55LiO5beu5byC6KGo6L6T5Ye677ya5Li75Y2P6K6uIHZzIOS/ruiuoueovyB2cyDpmYTku7bjgIIKCiMjIOS9leaXtuinpuWPkQoK55So5oi36KaB5q+U6L6D5Lik54mI5ZCI5ZCM44CB5om+5L+u5pS554K55oiW5qC45a+55L+u6K6i56i/5pe25L2/55So44CCCgojIyDmqKHlnovot6/nlLEKCi0g6aaW6YCJ77yaW2NsYXVkZS1vcHVzLTUtNl0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1vcHVzLTUtNi5odG1sKeOAgVtkZWVwc2Vlay12NC4xLWZsYXNoLTEyMTRdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9kZWVwc2Vlay12NC4xLWZsYXNoLTEyMTQuaHRtbCkKLSBCYXNlIFVSTO+8mmBodHRwczovL3RyeWFsbGFwaS5jb20vdjFg77yI5Zu95YaF6IqC54K5IGBodHRwczovL2FwaS50cnlhbGxhcGkuY29tL3YxYO+8iQotIOiuoei0ueWPo+W+hO+8muWunumZheaJo+i0uSA9IGB1bml0X3ByaWNlYCDDlyDku6TniYzliIbnu4TlgI3njofvvIzor6bop4HlkITmqKHlnovlrp7mtYvkuJPpobXvvJvpn7PpopEv5a6e5pe257G75qih5Z6L5aSa5L2/55So5LiT55So56uv54K577yIVGV4dCB0byBzcGVlY2ggLyBTcGVlY2ggdG8gdGV4dCAvIHJlYWx0aW1lIC8gQXN5bmMgc3BlZWNo77yJ77yMKirosIPnlKjliY3liqHlv4XmoLjlr7nmqKHlnovkuJPpobXliJflh7rnmoTmlK/mjIHnq6/ngrkqKu+8jOS4jeimgem7mOiupOWll+eUqCBgL3YxL2NoYXQvY29tcGxldGlvbnNg44CCCgojIyDlt6XkvZzmtYEKCjEuIOWFiOeUqOiEmuacrOWBmuacrOWcsOaWh+acrOWIh+adoeS4jiBkaWZmbGliIOeyl+avlOWvue+8jOS/neeVmeadoeasvue8luWPtwoyLiDlr7nor63kuYnlj5jljJbvvIjogIzpnZ7ku4XlrZfpnaLlt67lvILvvInnlKggYGNsYXVkZS1vcHVzLTUtNmAg6YCQ5p2h5Yik5a6a5beu5byC57G75Z6LCjMuIOi+k+WHuuihqOagvO+8mlvmnaHmrL7lj7cgfCDljp/ooajov7AgfCDmlrDooajov7AgfCDlt67lvILnsbvlnosgfCDlvbHlk40gfCDor4Hmja7kvY3nva5dCjQuIOS6uuW3peWkjeaguOmHkemineOAgeaXpeacn+OAgei0o+S7u+S4iumZkOetiemrmOmjjumZqeadoeasvgoKIyMg6aqM5pS25riF5Y2VCgotIFsgXSDmr4/mnaHlt67lvILlj6/lm57muq/ljp/mlocKLSBbIF0g6YeR6aKdL+aXpeacny/otKPku7vmnaHmrL7lt7LljZXni6zmoIfms6gKLSBbIF0g5pyq5oqK5qC85byP5beu5byC6K+v5oql5Li65a6e6LSo5Y+Y5pu0CgojIyDovrnnlYzkuI7lkIjop4QKCi0g5pys5bel5YW35LuF6L6F5Yqp5a6h6ZiF77yM5LiN5p6E5oiQ5rOV5b6L5oSP6KeB77yM6YeN6KaB5ZCI5ZCM6aG755Sx5omn5Lia5b6L5biI5aSN5qC4Ci0g5LiK5Lyg5YmN5YWI6ISx5pWP5b2T5LqL5Lq66Lqr5Lu95LiO5ZWG5Lia5py65a+GCgojIyDnpLrkvovmjIfku6QKCmBgYHRleHQK5q+U5a+56L+Z5Lik54mI6YeH6LSt5ZCI5ZCM55qE56ysIDPigJM5IOadoe+8jOWIl+WHuuWunui0qOWPmOabtOS4juWvueaIkeaWueS4jeWIqeeahOaUueWKqOOAggpgYGAK
+---
+name: clause-diff
+description: 合同条款逐条比对与差异表输出：主协议 vs 修订稿 vs 附件。
+---
+
+# clause-diff
+
+> 合同条款逐条比对与差异表输出：主协议 vs 修订稿 vs 附件。
+
+## 何时触发
+
+用户要比较两版合同、找修改点或核对修订稿时使用。
+
+## 模型路由
+
+- 首选：[claude-opus-5-6](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html)、[deepseek-v4.1-flash-1214](https://xianyu110.github.io/tryallapi-hub/models/deepseek-v4.1-flash-1214.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 先用脚本做本地文本切条与 difflib 粗比对，保留条款编号
+2. 对语义变化（而非仅字面差异）用 `claude-opus-5-6` 逐条判定差异类型
+3. 输出表格：[条款号 | 原表述 | 新表述 | 差异类型 | 影响 | 证据位置]
+4. 人工复核金额、日期、责任上限等高风险条款
+
+## 验收清单
+
+- [ ] 每条差异可回溯原文
+- [ ] 金额/日期/责任条款已单独标注
+- [ ] 未把格式差异误报为实质变更
+
+## 边界与合规
+
+- 本工具仅辅助审阅，不构成法律意见，重要合同须由执业律师复核
+- 上传前先脱敏当事人身份与商业机密
+
+## 示例指令
+
+```text
+比对这两版采购合同的第 3–9 条，列出实质变更与对我方不利的改动。
+```

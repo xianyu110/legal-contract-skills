@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IGF0dGFjaG1lbnQtY3Jvc3MtY2hlY2sKZGVzY3JpcHRpb246IOS4u+WNj+iuruS4jumZhOS7tuOAgeWOhuasoeS/ruiuoueahOS6pOWPieS4gOiHtOaAp+aguOafpe+8iOWQq+aKq+mcsuWPo+W+hOWGsueqge+8ieOAggotLS0KCiMgYXR0YWNobWVudC1jcm9zcy1jaGVjawoKPiDkuLvljY/orq7kuI7pmYTku7bjgIHljobmrKHkv67orqLnmoTkuqTlj4nkuIDoh7TmgKfmoLjmn6XvvIjlkKvmiqvpnLLlj6PlvoTlhrLnqoHvvInjgIIKCiMjIOS9leaXtuinpuWPkQoK55So5oi36KaB5qC45a+55ZCI5ZCM6ZmE5Lu244CB6KGl5YWF5Y2P6K6u44CB6ZmE5Lu25riF5Y2V5oiW5a+55aSW5oqr6Zyy5p2Q5paZ5pe25L2/55So44CCCgojIyDmqKHlnovot6/nlLEKCi0g6aaW6YCJ77yaW2NsYXVkZS1vcHVzLTUtNl0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1vcHVzLTUtNi5odG1sKeOAgVtncHQtNi4zLWFzdHJhXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZ3B0LTYuMy1hc3RyYS5odG1sKQotIEJhc2UgVVJM77yaYGh0dHBzOi8vdHJ5YWxsYXBpLmNvbS92MWDvvIjlm73lhoXoioLngrkgYGh0dHBzOi8vYXBpLnRyeWFsbGFwaS5jb20vdjFg77yJCi0g6K6h6LS55Y+j5b6E77ya5a6e6ZmF5omj6LS5ID0gYHVuaXRfcHJpY2VgIMOXIOS7pOeJjOWIhue7hOWAjeeOh++8jOivpuingeWQhOaooeWei+Wunua1i+S4k+mhte+8m+mfs+mikS/lrp7ml7bnsbvmqKHlnovlpJrkvb/nlKjkuJPnlKjnq6/ngrnvvIhUZXh0IHRvIHNwZWVjaCAvIFNwZWVjaCB0byB0ZXh0IC8gcmVhbHRpbWUgLyBBc3luYyBzcGVlY2jvvInvvIwqKuiwg+eUqOWJjeWKoeW/heaguOWvueaooeWei+S4k+mhteWIl+WHuueahOaUr+aMgeerr+eCuSoq77yM5LiN6KaB6buY6K6k5aWX55SoIGAvdjEvY2hhdC9jb21wbGV0aW9uc2DjgIIKCiMjIOW3peS9nOa1gQoKMS4g5YWI5bu656uL5paH5Lu25riF5Y2V5LiO54mI5pys5pe26Ze057q/77yI562+572y5pel44CB5L+u6K6i5pel44CB55Sf5pWI5pel77yJCjIuIOaKveWPluavj+S7veaWh+S7tuS4reeahOWumuS5ieOAgemHkemineOAgeacn+mZkOOAgeS5ieWKoeS4juS+i+Wkluadoeasvu+8jOe7n+S4gOWtl+auteWvuem9kAozLiDnlKggYGNsYXVkZS1vcHVzLTUtNmAg5p+l5om+5Yay56qB5LiO44CM5LuF5Ye6546w5Zyo6ZmE5Lu25Lit55qE5L+u6K6i44CNCjQuIOi+k+WHuuWGsueqgeefqemYte+8mlvkuovpobkgfCDmlofku7YgQSB8IOaWh+S7tiBCIHwg5Yay56qB57G75Z6LIHwg6K+B5o2uIHwg5bu66K6u5Yqo5L2cXQoKIyMg6aqM5pS25riF5Y2VCgotIFsgXSDmlofku7bniYjmnKzml7bpl7Tnur/lrozmlbQKLSBbIF0g6ZmE5Lu25Lit55qE6ZqQ5oCn5L+u6K6i5bey6KaG55uWCi0gWyBdIOWGsueqgemhuemAkOadoemZhOivgeaNrgoKIyMg6L6555WM5LiO5ZCI6KeECgotIOi/meaYryBPcHVzIDUuNiDlhazlvIDmvJTnpLrkuK3jgIzotLfmrL7ljY/orq7ljobmrKHkv67orqLkuI7pmYTku7blrqHorqHjgI3nmoTokL3lnLDlt6XkvZzmtYHvvIzkvYbnu5Pmnpzku43pnIDlvovluIjlpI3moLgKLSDmiavmj4/ku7bpnIDlhYggT0NSIOW5tuS6uuW3peaguOWvueWFs+mUruaVsOWtlwoKIyMg56S65L6L5oyH5LukCgpgYGB0ZXh0CuaguOWvueS4u+i0t+asvuWNj+iuruOAgTMg5Lu95L+u6K6i5LiO5YWo6YOo6ZmE5Lu277yM5om+5Ye65a+55aSW5oqr6Zyy5Y+j5b6E5LiO5Y2P6K6u57qm5a6a5LiN5LiA6Ie055qE5Zyw5pa544CCCmBgYAo=
+---
+name: attachment-cross-check
+description: 主协议与附件、历次修订的交叉一致性核查（含披露口径冲突）。
+---
+
+# attachment-cross-check
+
+> 主协议与附件、历次修订的交叉一致性核查（含披露口径冲突）。
+
+## 何时触发
+
+用户要核对合同附件、补充协议、附件清单或对外披露材料时使用。
+
+## 模型路由
+
+- 首选：[claude-opus-5-6](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html)、[gpt-6.3-astra](https://xianyu110.github.io/tryallapi-hub/models/gpt-6.3-astra.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 先建立文件清单与版本时间线（签署日、修订日、生效日）
+2. 抽取每份文件中的定义、金额、期限、义务与例外条款，统一字段对齐
+3. 用 `claude-opus-5-6` 查找冲突与「仅出现在附件中的修订」
+4. 输出冲突矩阵：[事项 | 文件 A | 文件 B | 冲突类型 | 证据 | 建议动作]
+
+## 验收清单
+
+- [ ] 文件版本时间线完整
+- [ ] 附件中的隐性修订已覆盖
+- [ ] 冲突项逐条附证据
+
+## 边界与合规
+
+- 这是 Opus 5.6 公开演示中「贷款协议历次修订与附件审计」的落地工作流，但结果仍需律师复核
+- 扫描件需先 OCR 并人工核对关键数字
+
+## 示例指令
+
+```text
+核对主贷款协议、3 份修订与全部附件，找出对外披露口径与协议约定不一致的地方。
+```

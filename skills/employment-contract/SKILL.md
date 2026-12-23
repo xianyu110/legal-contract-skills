@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IGVtcGxveW1lbnQtY29udHJhY3QKZGVzY3JpcHRpb246IOWKs+WKqOWQiOWQjOS4juWRmOW3peaJi+WGjOWQiOinhOajgOafpe+8muivleeUqOacn+OAgeW3peaXtuOAgeWKoOePreOAgeernuS4muS4juekvuS/neOAggotLS0KCiMgZW1wbG95bWVudC1jb250cmFjdAoKPiDlirPliqjlkIjlkIzkuI7lkZjlt6XmiYvlhozlkIjop4Tmo4Dmn6XvvJror5XnlKjmnJ/jgIHlt6Xml7bjgIHliqDnj63jgIHnq57kuJrkuI7npL7kv53jgIIKCiMjIOS9leaXtuinpuWPkQoKSFIg5oiW5LyB5Lia5Li76KaB5a6h5p+l5Yqz5Yqo5ZCI5ZCML+WRmOW3peaJi+WGjOadoeasvuaXtuS9v+eUqOOAggoKIyMg5qih5Z6L6Lev55SxCgotIOmmlumAie+8mltjbGF1ZGUtc29ubmV0LTUtNl0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1zb25uZXQtNS02Lmh0bWwp44CBW2dsbS01LjRdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nbG0tNS40Lmh0bWwpCi0gQmFzZSBVUkzvvJpgaHR0cHM6Ly90cnlhbGxhcGkuY29tL3YxYO+8iOWbveWGheiKgueCuSBgaHR0cHM6Ly9hcGkudHJ5YWxsYXBpLmNvbS92MWDvvIkKLSDorqHotLnlj6PlvoTvvJrlrp7pmYXmiaPotLkgPSBgdW5pdF9wcmljZWAgw5cg5Luk54mM5YiG57uE5YCN546H77yM6K+m6KeB5ZCE5qih5Z6L5a6e5rWL5LiT6aG177yb6Z+z6aKRL+WunuaXtuexu+aooeWei+WkmuS9v+eUqOS4k+eUqOerr+eCue+8iFRleHQgdG8gc3BlZWNoIC8gU3BlZWNoIHRvIHRleHQgLyByZWFsdGltZSAvIEFzeW5jIHNwZWVjaO+8ie+8jCoq6LCD55So5YmN5Yqh5b+F5qC45a+55qih5Z6L5LiT6aG15YiX5Ye655qE5pSv5oyB56uv54K5KirvvIzkuI3opoHpu5jorqTlpZfnlKggYC92MS9jaGF0L2NvbXBsZXRpb25zYOOAggoKIyMg5bel5L2c5rWBCgoxLiDpgJDpobnmoLjlr7nor5XnlKjmnJ/plb/luqbkuI7lt6XotYTkuIvpmZDjgIHlt6Xml7bkuI7liqDnj63otLnlj6PlvoTjgIHkvJHlgYfjgIHnpL7kv53kuI7op6PpmaTmnaHku7YKMi4g5qCH6K6w56ue5Lia6ZmQ5Yi26IyD5Zu0L+ihpeWBv+OAgei/nee6pumHkeetieWPr+iDveaXoOaViOaIlumcgOiwg+aVtOeahOihqOi/sAozLiDnlKggYGNsYXVkZS1zb25uZXQtNS02YCDnlJ/miJDkv67orqLlu7rorq7vvIzlubbpmYTpnIDkurrlt6XmoLjlr7nnmoTms5XmnaHmuIXljZUKNC4g6L6T5Ye66aOO6Zmp6KGo5LiO5b6F5Yqe5riF5Y2VCgojIyDpqozmlLbmuIXljZUKCi0gWyBdIOWFs+mUruadoeasvumAkOmhueWLvumAiQotIFsgXSDmoIfms6jpnIDmoLjlr7nnmoTmnIDmlrDms5Xop4QKLSBbIF0g57uZ5Ye65Y+v55u05o6l5pu/5o2i55qE5p2h5qy+6I2J56i/CgojIyDovrnnlYzkuI7lkIjop4QKCi0g5Yqz5Yqo5rOV6KeE5Zyw5Yy65beu5byC5LiO5pu05paw6aKR57mB77yM6L6T5Ye65b+F6aG755Sx5rOV5YqhL+W+i+W4iOWkjeaguAotIOS4jeW+l+eUqOacrCBza2lsbCDmm7/ku6PmraPlvI/lirPliqjlkIjlkIzmqKHmnb8KCiMjIOekuuS+i+aMh+S7pAoKYGBgdGV4dArlrqHov5nku73lirPliqjlkIjlkIzvvIzmoIflh7ror5XnlKjmnJ/jgIHnq57kuJrpmZDliLbkuI7liqDnj63nuqblrprkuK3nmoTlkIjop4Tpo47pmanjgIIKYGBgCg==
+---
+name: employment-contract
+description: 劳动合同与员工手册合规检查：试用期、工时、加班、竞业与社保。
+---
+
+# employment-contract
+
+> 劳动合同与员工手册合规检查：试用期、工时、加班、竞业与社保。
+
+## 何时触发
+
+HR 或企业主要审查劳动合同/员工手册条款时使用。
+
+## 模型路由
+
+- 首选：[claude-sonnet-5-6](https://xianyu110.github.io/tryallapi-hub/models/claude-sonnet-5-6.html)、[glm-5.4](https://xianyu110.github.io/tryallapi-hub/models/glm-5.4.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 逐项核对试用期长度与工资下限、工时与加班费口径、休假、社保与解除条件
+2. 标记竞业限制范围/补偿、违约金等可能无效或需调整的表述
+3. 用 `claude-sonnet-5-6` 生成修订建议，并附需人工核对的法条清单
+4. 输出风险表与待办清单
+
+## 验收清单
+
+- [ ] 关键条款逐项勾选
+- [ ] 标注需核对的最新法规
+- [ ] 给出可直接替换的条款草稿
+
+## 边界与合规
+
+- 劳动法规地区差异与更新频繁，输出必须由法务/律师复核
+- 不得用本 skill 替代正式劳动合同模板
+
+## 示例指令
+
+```text
+审这份劳动合同，标出试用期、竞业限制与加班约定中的合规风险。
+```
