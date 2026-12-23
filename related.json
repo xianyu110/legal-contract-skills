@@ -1,0 +1,410 @@
+{
+  "repo": "xianyu110/legal-contract-skills",
+  "updated_at": "2026-12-23T14:58:42Z",
+  "count": 22,
+  "total_stars": 14539,
+  "repos": [
+    {
+      "full_name": "open-legal-products/mike",
+      "html_url": "https://github.com/open-legal-products/mike",
+      "stars": 4647,
+      "language": "TypeScript",
+      "description": "Open Source Legal AI Platform",
+      "topics": [
+        "agent-harness",
+        "agentic-ai",
+        "legal-ai",
+        "legal-tech",
+        "local-ai",
+        "self-hosted-ai"
+      ],
+      "pushed_at": "2026-12-23"
+    },
+    {
+      "full_name": "zubair-trabzada/ai-legal-claude",
+      "html_url": "https://github.com/zubair-trabzada/ai-legal-claude",
+      "stars": 1925,
+      "language": "Python",
+      "description": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community",
+      "topics": [],
+      "pushed_at": "2026-03-27"
+    },
+    {
+      "full_name": "Open-Source-Legal/OpenContracts",
+      "html_url": "https://github.com/Open-Source-Legal/OpenContracts",
+      "stars": 1588,
+      "language": "Python",
+      "description": "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "contracts",
+        "document-intelligence",
+        "etl",
+        "etl-pipeline",
+        "knowledge-graph",
+        "legal-ai",
+        "legaltech",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "open-source-legal",
+        "prompt-engineering",
+        "rag",
+        "self-hosted",
+        "unstructured-data",
+        "vector-database"
+      ],
+      "pushed_at": "2026-12-23"
+    },
+    {
+      "full_name": "DevnorsAI/devnors-data-python",
+      "html_url": "https://github.com/DevnorsAI/devnors-data-python",
+      "stars": 1058,
+      "language": "Python",
+      "description": "Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI Agent、RAG 与工具调用而建。Python SDK for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data APIs, built for AI agents.",
+      "topics": [
+        "ai-agents",
+        "api-client",
+        "case-law",
+        "china",
+        "chinese",
+        "company-data",
+        "data-api",
+        "due-diligence",
+        "gaokao",
+        "hs-code",
+        "law",
+        "legaltech",
+        "llm",
+        "llm-tools",
+        "mcp",
+        "patents",
+        "procurement",
+        "python-sdk",
+        "rag",
+        "tool-calling"
+      ],
+      "pushed_at": "2026-12-22"
+    },
+    {
+      "full_name": "lawve-ai/awesome-legal-skills",
+      "html_url": "https://github.com/lawve-ai/awesome-legal-skills",
+      "stars": 1048,
+      "language": "Python",
+      "description": "A curated list of awesome Agent Skills for automating legal work",
+      "topics": [
+        "agent-skills",
+        "automation",
+        "law",
+        "legal-work",
+        "workflows"
+      ],
+      "pushed_at": "2026-12-22"
+    },
+    {
+      "full_name": "DevnorsAI/devnors-data-mcp",
+      "html_url": "https://github.com/DevnorsAI/devnors-data-mcp",
+      "stars": 978,
+      "language": "Python",
+      "description": "MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data.",
+      "topics": [
+        "ai-agents",
+        "case-law",
+        "china",
+        "chinese",
+        "chinese-law",
+        "company-data",
+        "due-diligence",
+        "fastmcp",
+        "gaokao",
+        "hs-code",
+        "legal-tech",
+        "llm",
+        "llm-tools",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "model-context-protocol",
+        "patents",
+        "streamable-http",
+        "tender"
+      ],
+      "pushed_at": "2026-12-22"
+    },
+    {
+      "full_name": "evolsb/claude-legal-skill",
+      "html_url": "https://github.com/evolsb/claude-legal-skill",
+      "stars": 542,
+      "language": "",
+      "description": "AI-powered contract review skill with CUAD risk detection, market benchmarks, and lawyer-ready redlines. Works with Claude Code, Codex, Cursor, and 26+ tools.",
+      "topics": [
+        "agent-skills",
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "contract-analysis",
+        "contract-review",
+        "cuad",
+        "cursor",
+        "due-diligence",
+        "legal",
+        "legal-ai",
+        "legal-tech",
+        "llm",
+        "mergers-and-acquisitions",
+        "nda",
+        "risk-detection"
+      ],
+      "pushed_at": "2026-07-23"
+    },
+    {
+      "full_name": "aa0101181514/tw-legal-rag",
+      "html_url": "https://github.com/aa0101181514/tw-legal-rag",
+      "stars": 402,
+      "language": "Python",
+      "description": "Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,294 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.",
+      "topics": [
+        "case-law",
+        "claude-mcp",
+        "court-judgments",
+        "law",
+        "legal",
+        "legal-ai",
+        "legal-research",
+        "legal-search",
+        "legal-tech",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python-cli",
+        "rag",
+        "retrieval-augmented-generation",
+        "semantic-search",
+        "taiwan",
+        "taiwan-law",
+        "taiwan-legal"
+      ],
+      "pushed_at": "2026-12-23"
+    },
+    {
+      "full_name": "lawglance/lawglance",
+      "html_url": "https://github.com/lawglance/lawglance",
+      "stars": 344,
+      "language": "Jupyter Notebook",
+      "description": "A free open source RAG based AI legal assistant.",
+      "topics": [
+        "ai",
+        "assistance",
+        "chromadb",
+        "crewai",
+        "django",
+        "langchain-python",
+        "legal",
+        "legalai",
+        "open-source"
+      ],
+      "pushed_at": "2026-09-21"
+    },
+    {
+      "full_name": "CSlawyer1985/contract-review-pro",
+      "html_url": "https://github.com/CSlawyer1985/contract-review-pro",
+      "stars": 342,
+      "language": "Python",
+      "description": "专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用",
+      "topics": [
+        "ai-assisted-law",
+        "chinese-law",
+        "contract-analysis",
+        "contract-review",
+        "lawyer-tools",
+        "legal-ai",
+        "legal-documents",
+        "legal-workflow",
+        "legaltech"
+      ],
+      "pushed_at": "2026-08-14"
+    },
+    {
+      "full_name": "Ramseygithub/ai-legal-compliance-assistant",
+      "html_url": "https://github.com/Ramseygithub/ai-legal-compliance-assistant",
+      "stars": 342,
+      "language": "Python",
+      "description": "AI-powered legal compliance assistant for alcohol beverage pricing laws — extracts, analyzes, and explains New York state-level regulationsusing RAG + knowledge-graph reasoning.",
+      "topics": [
+        "compliance",
+        "fastapi",
+        "knowledge-graph",
+        "legal-ai",
+        "llm",
+        "nlp",
+        "pricing-law",
+        "python",
+        "rag",
+        "regulatory-analysis"
+      ],
+      "pushed_at": "2026-02-03"
+    },
+    {
+      "full_name": "Vaquill-AI/awesome-legaltech",
+      "html_url": "https://github.com/Vaquill-AI/awesome-legaltech",
+      "stars": 289,
+      "language": "",
+      "description": "A curated list of awesome LegalTech resources - open source platforms, AI models, MCP servers, companies, datasets, and tools for the global legal ecosystem.",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "lawtech",
+        "legaltech"
+      ],
+      "pushed_at": "2026-12-23"
+    },
+    {
+      "full_name": "FuturixAI-and-Quantum-Works/Prism-Legal-OS",
+      "html_url": "https://github.com/FuturixAI-and-Quantum-Works/Prism-Legal-OS",
+      "stars": 223,
+      "language": "TypeScript",
+      "description": "Open-source legal AI for contract analysis, legal research, and litigation",
+      "topics": [
+        "legal-ai",
+        "legal-assistant",
+        "legal-os",
+        "legal-research",
+        "legal-tech"
+      ],
+      "pushed_at": "2026-10-03"
+    },
+    {
+      "full_name": "zh-xx/legal-assistant-skills",
+      "html_url": "https://github.com/zh-xx/legal-assistant-skills",
+      "stars": 182,
+      "language": "Python",
+      "description": "AI assistant skills for legal work. Compatible with Claude Code, Codex, and other platforms.",
+      "topics": [],
+      "pushed_at": "2026-04-18"
+    },
+    {
+      "full_name": "xiaodingfeng/contract-review",
+      "html_url": "https://github.com/xiaodingfeng/contract-review",
+      "stars": 175,
+      "language": "JavaScript",
+      "description": "Contract Review 是一个面向中文合同审查场景的 Web 应用。系统支持合同上传、AI 预分析、审查点配置、OnlyOffice 在线预览编辑、知识库检索、裁判文书增强、智能问答和受控联网搜索。",
+      "topics": [
+        "ai",
+        "contract",
+        "contract-review"
+      ],
+      "pushed_at": "2026-08-05"
+    },
+    {
+      "full_name": "vikashjeyaraman/opencouncil-contract-inspector",
+      "html_url": "https://github.com/vikashjeyaraman/opencouncil-contract-inspector",
+      "stars": 125,
+      "language": "HTML",
+      "description": "Proven 2026 Multi-Agent AI Review System – Verdict-Driven Quality Control",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-hallucination",
+        "ai-quality",
+        "anthropic",
+        "anti-sycophancy",
+        "claude",
+        "claude-code",
+        "claude-opus",
+        "claude-skill",
+        "claude-sonnet",
+        "llm-quality",
+        "llm-tools",
+        "multi-agent",
+        "prompt-engineering",
+        "skills",
+        "sycophancy"
+      ],
+      "pushed_at": "2026-12-23"
+    },
+    {
+      "full_name": "Vaquill-AI/ms-word-addin",
+      "html_url": "https://github.com/Vaquill-AI/ms-word-addin",
+      "stars": 87,
+      "language": "TypeScript",
+      "description": "Open Source Legal AI assistant for MS Word as Plugin - contract review, playbooks, drafting, and legal research task-pane add-in.",
+      "topics": [
+        "ai-assistant",
+        "contract-review",
+        "drafting",
+        "legal-ai",
+        "legal-research",
+        "legaltech",
+        "microsoft-word",
+        "office-addin",
+        "office-js",
+        "open-source",
+        "word-addin"
+      ],
+      "pushed_at": "2026-12-16"
+    },
+    {
+      "full_name": "antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT",
+      "html_url": "https://github.com/antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT",
+      "stars": 80,
+      "language": "Python",
+      "description": "",
+      "topics": [],
+      "pushed_at": "2026-07-24"
+    },
+    {
+      "full_name": "Mahender22/legal-mcp",
+      "html_url": "https://github.com/Mahender22/legal-mcp",
+      "stars": 69,
+      "language": "Python",
+      "description": "The first comprehensive US legal MCP server -- case law, citations, practice management, and court filings for AI assistants",
+      "topics": [],
+      "pushed_at": "2026-06-19"
+    },
+    {
+      "full_name": "chen-friedman/awesome-legaltech",
+      "html_url": "https://github.com/chen-friedman/awesome-legaltech",
+      "stars": 38,
+      "language": "",
+      "description": "Curated open-source Legal AI & LegalTech — tools, datasets, benchmarks, and learning resources. Global scope; jurisdiction-tagged.",
+      "topics": [],
+      "pushed_at": "2026-04-06"
+    },
+    {
+      "full_name": "digitallawyerorg/legaltechlist",
+      "html_url": "https://github.com/digitallawyerorg/legaltechlist",
+      "stars": 29,
+      "language": "JavaScript",
+      "description": "",
+      "topics": [],
+      "pushed_at": "2026-12-22"
+    },
+    {
+      "full_name": "apiotrowski-afk/awesome-legaltech-pl",
+      "html_url": "https://github.com/apiotrowski-afk/awesome-legaltech-pl",
+      "stars": 26,
+      "language": "Python",
+      "description": "Prawo w kodzie — katalog polskich narzędzi, danych i modeli dla prawa. API Sejmu/ELI, SAOS, CBOSA, orzecznictwo, serwery MCP, skille AI, anonimizacja dokumentów. Ze skalą otwartości i automatyczną kontrolą świeżości. A curated list of Polish legal tech.",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "legal-ai",
+        "legal-tech",
+        "legaltech",
+        "mcp",
+        "open-data",
+        "poland",
+        "polish-law",
+        "prawo"
+      ],
+      "pushed_at": "2026-12-23"
+    }
+  ]
+}

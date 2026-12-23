@@ -79,6 +79,39 @@ python scripts/contract_diff.py old.txt new.txt --review
 - 🔎 [claude-sonnet-5-6 实测专页](https://xianyu110.github.io/tryallapi-hub/models/claude-sonnet-5-6.html)
 - 🌐 [TryAllAPI 模型广场](https://tryallapi.com/pricing)
 
+<!-- RELATED:START -->
+## 🔭 同类仓库（每日自动更新）
+
+> 由 GitHub Actions 每天检索 GitHub 同类公开仓库（命中关键词：legal, lawyer, attorney, contract, compliance, clause），按星标排序自动更新；最近更新：**2026-12-23**。完整 22 个仓库数据见 [`related.json`](related.json)。
+
+| 仓库 | 星标 | 语言 | 简介 |
+| --- | ---: | --- | --- |
+| [open-legal-products/mike](https://github.com/open-legal-products/mike) | 4,647 | TypeScript | Open Source Legal AI Platform |
+| [zubair-trabzada/ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude) | 1,925 | Python | AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compl… |
+| [Open-Source-Legal/OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) | 1,588 | Python | The open-source document backend for legal AI: ingestion, annotation, permissions, citation gra… |
+| [DevnorsAI/devnors-data-python](https://github.com/DevnorsAI/devnors-data-python) | 1,058 | Python | Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI… |
+| [lawve-ai/awesome-legal-skills](https://github.com/lawve-ai/awesome-legal-skills) | 1,048 | Python | A curated list of awesome Agent Skills for automating legal work |
+| [DevnorsAI/devnors-data-mcp](https://github.com/DevnorsAI/devnors-data-mcp) | 978 | Python | MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考… |
+| [evolsb/claude-legal-skill](https://github.com/evolsb/claude-legal-skill) | 542 | — | AI-powered contract review skill with CUAD risk detection, market benchmarks, and lawyer-ready… |
+| [aa0101181514/tw-legal-rag](https://github.com/aa0101181514/tw-legal-rag) | 402 | Python | Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,294 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatG… |
+| [lawglance/lawglance](https://github.com/lawglance/lawglance) | 344 | Jupyter Notebook | A free open source RAG based AI legal assistant. |
+| [CSlawyer1985/contract-review-pro](https://github.com/CSlawyer1985/contract-review-pro) | 342 | Python | 专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用 |
+| [Ramseygithub/ai-legal-compliance-assistant](https://github.com/Ramseygithub/ai-legal-compliance-assistant) | 342 | Python | AI-powered legal compliance assistant for alcohol beverage pricing laws — extracts, analyzes, a… |
+| [Vaquill-AI/awesome-legaltech](https://github.com/Vaquill-AI/awesome-legaltech) | 289 | — | A curated list of awesome LegalTech resources - open source platforms, AI models, MCP servers,… |
+| [FuturixAI-and-Quantum-Works/Prism-Legal-OS](https://github.com/FuturixAI-and-Quantum-Works/Prism-Legal-OS) | 223 | TypeScript | Open-source legal AI for contract analysis, legal research, and litigation |
+| [zh-xx/legal-assistant-skills](https://github.com/zh-xx/legal-assistant-skills) | 182 | Python | AI assistant skills for legal work. Compatible with Claude Code, Codex, and other platforms. |
+| [xiaodingfeng/contract-review](https://github.com/xiaodingfeng/contract-review) | 175 | JavaScript | Contract Review 是一个面向中文合同审查场景的 Web 应用。系统支持合同上传、AI 预分析、审查点配置、OnlyOffice 在线预览编辑、知识库检索、裁判文书增强、智能问答… |
+| [vikashjeyaraman/opencouncil-contract-inspector](https://github.com/vikashjeyaraman/opencouncil-contract-inspector) | 125 | HTML | Proven 2026 Multi-Agent AI Review System – Verdict-Driven Quality Control |
+| [Vaquill-AI/ms-word-addin](https://github.com/Vaquill-AI/ms-word-addin) | 87 | TypeScript | Open Source Legal AI assistant for MS Word as Plugin - contract review, playbooks, drafting, an… |
+| [antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT](https://github.com/antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT) | 80 | Python | — |
+| [Mahender22/legal-mcp](https://github.com/Mahender22/legal-mcp) | 69 | Python | The first comprehensive US legal MCP server -- case law, citations, practice management, and co… |
+| [chen-friedman/awesome-legaltech](https://github.com/chen-friedman/awesome-legaltech) | 38 | — | Curated open-source Legal AI & LegalTech — tools, datasets, benchmarks, and learning resources.… |
+
+_表格仅展示前 20 个，其余见 [`related.json`](related.json)。_
+
+> 收录规则：非 fork、未归档、未命中排除词；想新增或剔除仓库，欢迎通过 [Issue 表单](https://github.com/xianyu110/legal-contract-skills/issues/new?template=contact.yml) 反馈。
+<!-- RELATED:END -->
+
 ### 联系与免责
 
 非官方社区整理，与 Anthropic / OpenAI / DeepSeek 等厂商无关；不构成法律意见。反馈请用 [GitHub Issue 联系表单](https://github.com/xianyu110/legal-contract-skills/issues/new?template=contact.yml)。
