@@ -82,19 +82,19 @@ python scripts/contract_diff.py old.txt new.txt --review
 <!-- RELATED:START -->
 ## 🔭 同类仓库（每日自动更新）
 
-> 由 GitHub Actions 每天检索 GitHub 同类公开仓库（命中关键词：legal, lawyer, attorney, contract, compliance, clause），按星标排序自动更新；最近更新：**2026-12-25**。完整 22 个仓库数据见 [`related.json`](related.json)。
+> 由 GitHub Actions 每天检索 GitHub 同类公开仓库（命中关键词：legal, lawyer, attorney, contract, compliance, clause），按星标排序自动更新；最近更新：**2026-12-26**。完整 22 个仓库数据见 [`related.json`](related.json)。
 
 | 仓库 | 星标 | 语言 | 简介 |
 | --- | ---: | --- | --- |
-| [open-legal-products/mike](https://github.com/open-legal-products/mike) | 4,652 | TypeScript | Open Source Legal AI Platform |
+| [open-legal-products/mike](https://github.com/open-legal-products/mike) | 4,661 | TypeScript | Open Source Legal AI Platform |
 | [zubair-trabzada/ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude) | 1,927 | Python | AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compl… |
-| [Open-Source-Legal/OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) | 1,591 | Python | The open-source document backend for legal AI: ingestion, annotation, permissions, citation gra… |
-| [DevnorsAI/devnors-data-python](https://github.com/DevnorsAI/devnors-data-python) | 1,067 | Python | Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI… |
+| [Open-Source-Legal/OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) | 1,593 | Python | The open-source document backend for legal AI: ingestion, annotation, permissions, citation gra… |
+| [DevnorsAI/devnors-data-python](https://github.com/DevnorsAI/devnors-data-python) | 1,070 | Python | Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI… |
 | [lawve-ai/awesome-legal-skills](https://github.com/lawve-ai/awesome-legal-skills) | 1,049 | Python | A curated list of awesome Agent Skills for automating legal work |
-| [DevnorsAI/devnors-data-mcp](https://github.com/DevnorsAI/devnors-data-mcp) | 988 | Python | MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考… |
-| [evolsb/claude-legal-skill](https://github.com/evolsb/claude-legal-skill) | 543 | — | AI-powered contract review skill with CUAD risk detection, market benchmarks, and lawyer-ready… |
+| [DevnorsAI/devnors-data-mcp](https://github.com/DevnorsAI/devnors-data-mcp) | 996 | Python | MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考… |
+| [evolsb/claude-legal-skill](https://github.com/evolsb/claude-legal-skill) | 544 | — | AI-powered contract review skill with CUAD risk detection, market benchmarks, and lawyer-ready… |
 | [aa0101181514/tw-legal-rag](https://github.com/aa0101181514/tw-legal-rag) | 404 | Python | Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,294 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatG… |
-| [CSlawyer1985/contract-review-pro](https://github.com/CSlawyer1985/contract-review-pro) | 345 | Python | 专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用 |
+| [CSlawyer1985/contract-review-pro](https://github.com/CSlawyer1985/contract-review-pro) | 346 | Python | 专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用 |
 | [lawglance/lawglance](https://github.com/lawglance/lawglance) | 344 | Jupyter Notebook | A free open source RAG based AI legal assistant. |
 | [Ramseygithub/ai-legal-compliance-assistant](https://github.com/Ramseygithub/ai-legal-compliance-assistant) | 342 | Python | AI-powered legal compliance assistant for alcohol beverage pricing laws — extracts, analyzes, a… |
 | [Vaquill-AI/awesome-legaltech](https://github.com/Vaquill-AI/awesome-legaltech) | 290 | — | A curated list of awesome LegalTech resources - open source platforms, AI models, MCP servers,… |

@@ -1,13 +1,13 @@
 {
   "repo": "xianyu110/legal-contract-skills",
-  "updated_at": "2026-12-25T07:07:49Z",
+  "updated_at": "2026-12-26T06:48:27Z",
   "count": 22,
-  "total_stars": 14577,
+  "total_stars": 14601,
   "repos": [
     {
       "full_name": "open-legal-products/mike",
       "html_url": "https://github.com/open-legal-products/mike",
-      "stars": 4652,
+      "stars": 4661,
       "language": "TypeScript",
       "description": "Open Source Legal AI Platform",
       "topics": [
@@ -32,7 +32,7 @@
     {
       "full_name": "Open-Source-Legal/OpenContracts",
       "html_url": "https://github.com/Open-Source-Legal/OpenContracts",
-      "stars": 1591,
+      "stars": 1593,
       "language": "Python",
       "description": "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.",
       "topics": [
@@ -57,12 +57,12 @@
         "unstructured-data",
         "vector-database"
       ],
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
     },
     {
       "full_name": "DevnorsAI/devnors-data-python",
       "html_url": "https://github.com/DevnorsAI/devnors-data-python",
-      "stars": 1067,
+      "stars": 1070,
       "language": "Python",
       "description": "Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI Agent、RAG 与工具调用而建。Python SDK for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data APIs, built for AI agents.",
       "topics": [
@@ -107,7 +107,7 @@
     {
       "full_name": "DevnorsAI/devnors-data-mcp",
       "html_url": "https://github.com/DevnorsAI/devnors-data-mcp",
-      "stars": 988,
+      "stars": 996,
       "language": "Python",
       "description": "MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data.",
       "topics": [
@@ -137,7 +137,7 @@
     {
       "full_name": "evolsb/claude-legal-skill",
       "html_url": "https://github.com/evolsb/claude-legal-skill",
-      "stars": 543,
+      "stars": 544,
       "language": "",
       "description": "AI-powered contract review skill with CUAD risk detection, market benchmarks, and lawyer-ready redlines. Works with Claude Code, Codex, Cursor, and 26+ tools.",
       "topics": [
@@ -196,7 +196,7 @@
     {
       "full_name": "CSlawyer1985/contract-review-pro",
       "html_url": "https://github.com/CSlawyer1985/contract-review-pro",
-      "stars": 345,
+      "stars": 346,
       "language": "Python",
       "description": "专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用",
       "topics": [
@@ -327,7 +327,7 @@
         "skills",
         "sycophancy"
       ],
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
     },
     {
       "full_name": "Vaquill-AI/ms-word-addin",
