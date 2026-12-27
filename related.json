@@ -1,13 +1,13 @@
 {
   "repo": "xianyu110/legal-contract-skills",
-  "updated_at": "2026-12-26T06:48:27Z",
+  "updated_at": "2026-12-27T06:40:52Z",
   "count": 22,
-  "total_stars": 14601,
+  "total_stars": 14616,
   "repos": [
     {
       "full_name": "open-legal-products/mike",
       "html_url": "https://github.com/open-legal-products/mike",
-      "stars": 4661,
+      "stars": 4667,
       "language": "TypeScript",
       "description": "Open Source Legal AI Platform",
       "topics": [
@@ -57,12 +57,12 @@
         "unstructured-data",
         "vector-database"
       ],
-      "pushed_at": "2026-12-26"
+      "pushed_at": "2026-12-27"
     },
     {
       "full_name": "DevnorsAI/devnors-data-python",
       "html_url": "https://github.com/DevnorsAI/devnors-data-python",
-      "stars": 1070,
+      "stars": 1072,
       "language": "Python",
       "description": "Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI Agent、RAG 与工具调用而建。Python SDK for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data APIs, built for AI agents.",
       "topics": [
@@ -92,7 +92,7 @@
     {
       "full_name": "lawve-ai/awesome-legal-skills",
       "html_url": "https://github.com/lawve-ai/awesome-legal-skills",
-      "stars": 1049,
+      "stars": 1051,
       "language": "Python",
       "description": "A curated list of awesome Agent Skills for automating legal work",
       "topics": [
@@ -107,7 +107,7 @@
     {
       "full_name": "DevnorsAI/devnors-data-mcp",
       "html_url": "https://github.com/DevnorsAI/devnors-data-mcp",
-      "stars": 996,
+      "stars": 1000,
       "language": "Python",
       "description": "MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data.",
       "topics": [
@@ -166,7 +166,7 @@
     {
       "full_name": "aa0101181514/tw-legal-rag",
       "html_url": "https://github.com/aa0101181514/tw-legal-rag",
-      "stars": 404,
+      "stars": 405,
       "language": "Python",
       "description": "Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,294 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.",
       "topics": [
@@ -327,7 +327,7 @@
         "skills",
         "sycophancy"
       ],
-      "pushed_at": "2026-12-26"
+      "pushed_at": "2026-12-27"
     },
     {
       "full_name": "Vaquill-AI/ms-word-addin",
@@ -384,7 +384,7 @@
       "language": "JavaScript",
       "description": "",
       "topics": [],
-      "pushed_at": "2026-12-22"
+      "pushed_at": "2026-12-26"
     },
     {
       "full_name": "apiotrowski-afk/awesome-legaltech-pl",
