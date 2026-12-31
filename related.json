@@ -1,13 +1,13 @@
 {
   "repo": "xianyu110/legal-contract-skills",
-  "updated_at": "2026-12-29T07:45:34Z",
+  "updated_at": "2026-12-31T07:28:56Z",
   "count": 22,
-  "total_stars": 14667,
+  "total_stars": 14720,
   "repos": [
     {
       "full_name": "open-legal-products/mike",
       "html_url": "https://github.com/open-legal-products/mike",
-      "stars": 4673,
+      "stars": 4678,
       "language": "TypeScript",
       "description": "Open Source Legal AI Platform",
       "topics": [
@@ -18,12 +18,12 @@
         "local-ai",
         "self-hosted-ai"
       ],
-      "pushed_at": "2026-12-29"
+      "pushed_at": "2026-12-30"
     },
     {
       "full_name": "zubair-trabzada/ai-legal-claude",
       "html_url": "https://github.com/zubair-trabzada/ai-legal-claude",
-      "stars": 1929,
+      "stars": 1934,
       "language": "Python",
       "description": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community",
       "topics": [],
@@ -32,7 +32,7 @@
     {
       "full_name": "Open-Source-Legal/OpenContracts",
       "html_url": "https://github.com/Open-Source-Legal/OpenContracts",
-      "stars": 1594,
+      "stars": 1598,
       "language": "Python",
       "description": "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.",
       "topics": [
@@ -57,12 +57,12 @@
         "unstructured-data",
         "vector-database"
       ],
-      "pushed_at": "2026-12-29"
+      "pushed_at": "2026-12-31"
     },
     {
       "full_name": "DevnorsAI/devnors-data-python",
       "html_url": "https://github.com/DevnorsAI/devnors-data-python",
-      "stars": 1083,
+      "stars": 1095,
       "language": "Python",
       "description": "Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报等中国数据 API，为 AI Agent、RAG 与工具调用而建。Python SDK for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data APIs, built for AI agents.",
       "topics": [
@@ -92,7 +92,7 @@
     {
       "full_name": "lawve-ai/awesome-legal-skills",
       "html_url": "https://github.com/lawve-ai/awesome-legal-skills",
-      "stars": 1055,
+      "stars": 1058,
       "language": "Python",
       "description": "A curated list of awesome Agent Skills for automating legal work",
       "topics": [
@@ -107,7 +107,7 @@
     {
       "full_name": "DevnorsAI/devnors-data-mcp",
       "html_url": "https://github.com/DevnorsAI/devnors-data-mcp",
-      "stars": 1019,
+      "stars": 1036,
       "language": "Python",
       "description": "MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data.",
       "topics": [
@@ -137,7 +137,7 @@
     {
       "full_name": "evolsb/claude-legal-skill",
       "html_url": "https://github.com/evolsb/claude-legal-skill",
-      "stars": 548,
+      "stars": 551,
       "language": "",
       "description": "AI-powered contract review skill with CUAD risk detection, market benchmarks, and lawyer-ready redlines. Works with Claude Code, Codex, Cursor, and 26+ tools.",
       "topics": [
@@ -166,9 +166,9 @@
     {
       "full_name": "aa0101181514/tw-legal-rag",
       "html_url": "https://github.com/aa0101181514/tw-legal-rag",
-      "stars": 405,
+      "stars": 408,
       "language": "Python",
-      "description": "Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,296 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.",
+      "description": "Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,297 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.",
       "topics": [
         "case-law",
         "claude-mcp",
@@ -191,12 +191,12 @@
         "taiwan-law",
         "taiwan-legal"
       ],
-      "pushed_at": "2026-12-27"
+      "pushed_at": "2026-12-31"
     },
     {
       "full_name": "CSlawyer1985/contract-review-pro",
       "html_url": "https://github.com/CSlawyer1985/contract-review-pro",
-      "stars": 348,
+      "stars": 349,
       "language": "Python",
       "description": "专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用",
       "topics": [
@@ -292,7 +292,7 @@
     {
       "full_name": "xiaodingfeng/contract-review",
       "html_url": "https://github.com/xiaodingfeng/contract-review",
-      "stars": 177,
+      "stars": 178,
       "language": "JavaScript",
       "description": "Contract Review 是一个面向中文合同审查场景的 Web 应用。系统支持合同上传、AI 预分析、审查点配置、OnlyOffice 在线预览编辑、知识库检索、裁判文书增强、智能问答和受控联网搜索。",
       "topics": [
@@ -327,7 +327,7 @@
         "skills",
         "sycophancy"
       ],
-      "pushed_at": "2026-12-29"
+      "pushed_at": "2026-12-31"
     },
     {
       "full_name": "Vaquill-AI/ms-word-addin",
@@ -348,12 +348,12 @@
         "open-source",
         "word-addin"
       ],
-      "pushed_at": "2026-12-16"
+      "pushed_at": "2026-12-31"
     },
     {
       "full_name": "antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT",
       "html_url": "https://github.com/antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT",
-      "stars": 79,
+      "stars": 78,
       "language": "Python",
       "description": "",
       "topics": [],
@@ -375,7 +375,7 @@
       "language": "",
       "description": "Curated open-source Legal AI & LegalTech — tools, datasets, benchmarks, and learning resources. Global scope; jurisdiction-tagged.",
       "topics": [],
-      "pushed_at": "2026-12-27"
+      "pushed_at": "2026-12-30"
     },
     {
       "full_name": "digitallawyerorg/legaltechlist",
